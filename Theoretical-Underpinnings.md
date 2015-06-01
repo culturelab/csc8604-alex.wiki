@@ -3,17 +3,13 @@ For decades, pedagogues have been developing new forms of reform pedagogics to e
 **Open Learning – Falko Peschel**
 Falko Peschel developed the idea of Offener Unterricht, or open learning through his unorthodox educational experiments and publications. He has developed a four step process (Peschel, 2012) of opening a classroom (see sidebar) based on the idea that learning is a pleasure that children will engage with if they are in charge of their own lives and time.   
 
-* _STEP 0: A PRELIMINARY STEP TOWARDS OPEN LEARNING_
-This is only a preliminary step towards opening the learning happening in a classroom, and is considered to be Geöffneter Unterricht rather than Offener Unterricht. This implies a teacher opens the use of relatively unimportant components of the lesson (such as time, place, or social form of learning). The content, methods, and learning processes however are determined entirely by the teacher. 
+* _STEP 0: A PRELIMINARY STEP TOWARDS OPEN LEARNING_: This is only a preliminary step towards opening the learning happening in a classroom, and is considered to be Geöffneter Unterricht rather than Offener Unterricht. This implies a teacher opens the use of relatively unimportant components of the lesson (such as time, place, or social form of learning). The content, methods, and learning processes however are determined entirely by the teacher. 
 
-* _STEP 1: METHODOLOGICAL OPENING OF LEARNING_ 
-* This is considered to be the baseline for opening learning and is based on the constructivist and learning-psychological assumption that learning is a self-active process. In this st888m8miage, the pathway to learning is freed up, while the teacher still determines the circumstances, content, and problems making them available to students.  
+* _STEP 1: METHODOLOGICAL OPENING OF LEARNING_: This is considered to be the baseline for opening learning and is based on the constructivist and learning-psychological assumption that learning is a self-active process. In this st888m8miage, the pathway to learning is freed up, while the teacher still determines the circumstances, content, and problems making them available to students.  
 
-* _STEP 2: METHODOLOGICAL AND CONTENT OPENING_
-* This is an extension of step 1 towards the dimension of content opening, based on the idea that learning should be based on personal interests. For a teacher, this means that there are no pre-constructed materials or preconceived learning processes. Instead, students produce and bring in topics of personal interest. 
+* _STEP 2: METHODOLOGICAL AND CONTENT OPENING_: This is an extension of step 1 towards the dimension of content opening, based on the idea that learning should be based on personal interests. For a teacher, this means that there are no pre-constructed materials or preconceived learning processes. Instead, students produce and bring in topics of personal interest. 
 
-* _STEP 3: SOCIAL-INTEGRATIVE OPENING OF LEARNING_
-* It is tried to integrate ideas of Basisdemokratie in collaboration with students. This means that no rules or norms are determined by the teacher. Living together, changes, and adaptation to the environment are determined by the community based on rules and agreements determined by all. 
+* _STEP 3: SOCIAL-INTEGRATIVE OPENING OF LEARNING_: It is tried to integrate ideas of Basisdemokratie in collaboration with students. This means that no rules or norms are determined by the teacher. Living together, changes, and adaptation to the environment are determined by the community based on rules and agreements determined by all. 
 
 **Democratising Education**
 To take this even further, the democratization of education is incredibly important when wanting to integrate students in all aspects of their learning pathways. First we will show an example of a school built on this idea. Secondly, we will give an example of a reform pedagogy built on democratic ideals. 
