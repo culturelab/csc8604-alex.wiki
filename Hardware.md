@@ -44,3 +44,12 @@ Weight: 118g
 To facilitate the capturing of tasks, Alex and Sam are fitted with an [ArduCAM-M-2MP camera](http://www.uctronics.com/arducam-mini-module-camera-shield-w-2-mp-ov2640-for-arduino-uno-mega2560-board.html). The camera is an optimised version of ArduCAM shield Rev.C, and is a high definition 2MP SPI camera, reducing the complexity of the camera control interface.
 
 ![](http://www.uctronics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/a/r/arduino_mini_2mp_1.jpg)
+Key features of the camera include:
+* 2MP image sensor OV2640 
+* M12 mount or CS mount lens holder with changeable lens options 
+* IR sensitive with proper lens combination 
+* I2C interface for the sensor configuration 
+* SPI interface for camera commands and data stream 
+* All IO ports are 5V/3.3V tolerant 
+* Support JPEG compression mode, single and multiple shoot mode, one time capture multiple read operation, burst read operation, low power mode and etc. 
+* Well mated with standard Arduino boards Provide open source code library for Arduino, STM32, Chipkit, Raspberry Pi, BeagleBone Black 
