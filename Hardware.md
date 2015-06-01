@@ -39,6 +39,7 @@ Key features of the display include:
 * Suitable for Raspberry Pi series; and also support Banana Pi, pcDuino or Cubieboard etc.( but the touch function is unavailable)
 
 Cost: £33.84
+
 Weight: 118g
 ***
 
