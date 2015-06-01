@@ -28,4 +28,4 @@ Weight: 1g
 
 **Interactive Display**
 
-We chose a 5 inch HDMI TFT LCD Touch Screen Shield (800 x 480) which is compatible with [Raspberry Pi 2 Model B]
+We chose the [5 inch HDMI TFT LCD Touch Screen Shield (800 x 480)](http://eud.dx.com/product/5-inch-hdmi-tft-lcd-touch-screen-shield-800-x-480-for-raspberry-pi-2-model-b-b-a-b-844384212#.VWxwxlxVhHz) which is compatible with [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/)
