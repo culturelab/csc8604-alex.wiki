@@ -32,11 +32,11 @@ We chose the [5 inch HDMI TFT LCD Touch Screen Shield (800 x 480)](http://eud.dx
 ![](http://img.dxcdn.com/productimages/sku_384212_2.jpg)
 
 Key features of the display include:
-* 800 x 480 resolution;
-* Resistive screen;
+* 800 x 480 resolution
+* Resistive screen
 * Backlight control switch
 * Working voltage DC 5V / 2A
-* Suitable for Raspberry Pi series; and also support Banana Pi, pcDuino or Cubieboard etc.( but the touch function is unavailable)
+* Suitable for Raspberry Pi series and also supported by Banana Pi, pcDuino or Cubieboard etc.( but the touch function is unavailable)
 
 Cost: £33.84
 Weight: 118g
