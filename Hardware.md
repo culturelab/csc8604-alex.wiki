@@ -25,3 +25,7 @@ The [Verbatim Micro SDHC Card 16GB Class 10](http://uk.rs-online.com/web/p/secur
 Cost: £6.90        
 Weight: 1g
 ***
+
+**Interactive Display**
+
+We chose a 5 inch HDMI TFT LCD Touch Screen Shield (800 x 480) which is compatible with [Raspberry Pi 2 Model B]
