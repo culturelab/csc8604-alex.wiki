@@ -42,7 +42,7 @@ Cost: £33.84
 Weight: 118g
 ***
 
-**Camera & Camera Trigger**
+**Camera & Camera Trigger (including resistors)**
 
 To facilitate the capturing of tasks, Alex and Sam are fitted with an [ArduCAM-M-2MP camera](http://www.uctronics.com/arducam-mini-module-camera-shield-w-2-mp-ov2640-for-arduino-uno-mega2560-board.html). The camera is an optimised version of ArduCAM shield Rev.C, and is a high definition 2MP SPI camera, reducing the complexity of the camera control interface.
 
@@ -57,10 +57,10 @@ Key features of the camera include:
 * Support JPEG compression mode, single and multiple shoot mode, one time capture multiple read operation, burst read operation, low power mode and etc. 
 * Well mated with standard Arduino boards Provide open source code library for Arduino, STM32, Chipkit, Raspberry Pi, BeagleBone Black 
 
-The [Capacitive Touch Switch](http://proto-pic.co.uk/capacitive-touch-switch-2-channel/) is used as the camera trigger for Alex and Sam. The device contains 2 capacitive sensor input pins and supports enhanced functionality including proximity-sensing and power-on touch detection.
+The [Capacitive Touch Switch](http://proto-pic.co.uk/capacitive-touch-switch-2-channel/) is used as the camera trigger for Alex and Sam. The device contains 2 capacitive sensor input pins and supports enhanced functionality including proximity-sensing and power-on touch detection. A 1M OHM 1/4 watt resistor is used also (no photo displayed). 
 
 ![](http://cdn2.bigcommerce.com/server500/810ec/products/5765/images/26814/8dipPackageGeneric__50930.1427967034.168.168.jpg?c=2)
 
 
-Cost: £23.91 (camera) + £2.40 (camera trigger)
-Weight: 20g (camera) + 1g  (camera trigger)
+Cost: £23.91 (camera) + £2.40 (camera trigger) + £0.25 (resistor)
+Weight: 20g (camera) + 1g  (camera trigger)  + 1g (resistor)
