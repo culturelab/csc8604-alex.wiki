@@ -5,6 +5,7 @@ Short intro to Hardware
 **The Battery and Wireless Charing Module**
 
 In order to keep Alex and Sam healthy and charged, we need a battery. The one that we chose is the [Petiisntoy 50000mAh External Power Bank Backup Dual USB Charger for iPhone iPad HTC PSP](http://www.amazon.co.uk/Petiisntoy-50000mAh-External-Backup-Charger/dp/B00NOPXZTG/). Along with the [Wireless Charging Module](https://www.coolcomponents.co.uk/wireless-charging-module-5v-1a.html) we were able to ensure that the toys would be ready to go at all times by allowing them to charge without being plugged in. It is made up of a transmitter and insulation coil with an output of up to 5v and 1A when there is a 5v input. 
+
 ![](http://ecx.images-amazon.com/images/I/31QwBlG23HL._SX300_.jpg)
 
 Cost: £14.99 (battery) + £6.79 (charging module)       
