@@ -4,7 +4,7 @@ For decades, pedagogues have been developing new forms of reform pedagogics to e
 
 **Open Learning – Falko Peschel**
 
-Falko Peschel developed the idea of Offener Unterricht, or open learning through his unorthodox educational experiments and publications. He has developed a four step process (Peschel, 2012) of opening a classroom (see sidebar) based on the idea that learning is a pleasure that children will engage with if they are in charge of their own lives and time.   
+[Falko Peschel](http://www.amazon.com/Falko-Peschel/e/B00J4JTK5O) developed the idea of Offener Unterricht, or open learning through his unorthodox educational experiments and publications. He has developed a four step process of opening a classroom based on the idea that learning is a pleasure that children will engage with if they are in charge of their own lives and time.   
 
 * _STEP 0: A PRELIMINARY STEP TOWARDS OPEN LEARNING_: This is only a preliminary step towards opening the learning happening in a classroom, and is considered to be Geöffneter Unterricht rather than Offener Unterricht. This implies a teacher opens the use of relatively unimportant components of the lesson (such as time, place, or social form of learning). The content, methods, and learning processes however are determined entirely by the teacher. 
 
@@ -20,10 +20,10 @@ Falko Peschel developed the idea of Offener Unterricht, or open learning through
 
 To take this even further, the democratization of education is incredibly important when wanting to integrate students in all aspects of their learning pathways. First we will show an example of a school built on this idea. Secondly, we will give an example of a reform pedagogy built on democratic ideals. 
 
-_LABORSCHULE BIELEFELD_
+[_LABORSCHULE BIELEFELD_](http://www.uni-bielefeld.de/LS/laborschule_neu/index.html):
 The Laborschule Bielefeld is an example of a school that focuses on this democratization of education. Currently, It is the aim of this project to develop meaningful, self-directed and constructive strategies and means for homework in an open learning environment. 
 
-_FREINET PEDAGOGIES – CELESTINE FREINET_
+[_FREINET PEDAGOGIES – CELESTINE FREINET_](http://www.ibe.unesco.org/publications/ThinkersPdf/freinete.pdf):
 Freinet pedagogics, much like Peschel’s ideas of open learning, are based on the idea that children want to, and like to learn. One main aspect of the pedagogy is the development of student-curated textbooks, texts, journals, etc. Other important aspects of Freinet’s pedagogy are the importance of sharing of learning between different groups, as well as eliminating the idea of confining learning to schools. 
 
 ***
