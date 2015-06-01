@@ -12,7 +12,15 @@ Weight: 249g
 
 **The Raspberry Pi**
 
-We chose the [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/) as the core of Alex and Sam because ...
+We chose the [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/) as the core of Alex and Sam. This tiny computer board is an upgrade of the previous Pi B+ board. It runs on an ARM Cortex-A7 processor, which allows it to run all ARM GNU/Linux distributions (eg. Snappy Ubuntu Core and Microsoft Windows 10). This means, that it runs at 900 MHz with the BCM2836 SoC (which means that it has more Internet of Things capability and connectivity than its forerunner). Also, it has six times the processing power of its predecessor which means it's quicker to start-up. 
 
 Cost: £26.60          
 Weight: 59g
+***
+
+**The Memory Card**
+
+The [Verbatim Micro SDHC Card 16GB Class 10](http://uk.rs-online.com/web/p/secure-digital-cards/7504792/) is a MicroSDHC Card with a Speed Class Rating of 10. It has a capacity of 16GB which should be more than enough to store the text and picture input data, as well as all the software that is needed for this project. 
+
+Cost: £6.90        
+Weight: 1g
