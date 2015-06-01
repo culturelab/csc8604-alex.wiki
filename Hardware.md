@@ -20,7 +20,7 @@ Weight: 59g
 
 **The Memory Card**
 
-The [Verbatim Micro SDHC Card 16GB Class 10](http://uk.rs-online.com/web/p/secure-digital-cards/7504792/) is a MicroSDHC Card with a Speed Class Rating of 10. It has a capacity of 16GB which should be more than enough to store the text and picture input data, as well as all the software that is needed for this project. 
+The [Verbatim Micro SDHC Card 16GB Class 10](http://uk.rs-online.com/web/p/secure-digital-cards/7504792/) is a MicroSDHC Card with a Speed Class Rating of 10. It has a capacity of 16GB which should be more than enough to store the text and picture input data, as well as all the software that is needed for Alex and Sam to keep the learning going. 
 
 Cost: £6.90        
 Weight: 1g
