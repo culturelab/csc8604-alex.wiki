@@ -4,7 +4,7 @@ For decades, pedagogues have been developing new forms of reform pedagogics to e
 Falko Peschel developed the idea of Offener Unterricht, or open learning through his unorthodox educational experiments and publications. He has developed a four step process (Peschel, 2012) of opening a classroom (see sidebar) based on the idea that learning is a pleasure that children will engage with if they are in charge of their own lives and time.   
 
 * _STEP 0: A PRELIMINARY STEP TOWARDS OPEN LEARNING_
-* This is only a preliminary step towards opening the learning happening in a classroom, and is considered to be Geöffneter Unterricht rather than Offener Unterricht. This implies a teacher opens the use of relatively unimportant components of the lesson (such as time, place, or social form of learning). The content, methods, and learning processes however are determined entirely by the teacher. 
+This is only a preliminary step towards opening the learning happening in a classroom, and is considered to be Geöffneter Unterricht rather than Offener Unterricht. This implies a teacher opens the use of relatively unimportant components of the lesson (such as time, place, or social form of learning). The content, methods, and learning processes however are determined entirely by the teacher. 
 
 * _STEP 1: METHODOLOGICAL OPENING OF LEARNING_ 
 * This is considered to be the baseline for opening learning and is based on the constructivist and learning-psychological assumption that learning is a self-active process. In this st888m8miage, the pathway to learning is freed up, while the teacher still determines the circumstances, content, and problems making them available to students.  
