@@ -69,3 +69,6 @@ The [Capacitive Touch Switch](http://proto-pic.co.uk/capacitive-touch-switch-2-c
 
 Cost: £23.91 (camera) + £2.40 (camera trigger) + £0.25 (resistor)
 Weight: 20g (camera) + 1g  (camera trigger)  + 1g (resistor)
+***
+
+**RFID + RFID Antenna**
