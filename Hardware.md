@@ -24,3 +24,4 @@ The [Verbatim Micro SDHC Card 16GB Class 10](http://uk.rs-online.com/web/p/secur
 
 Cost: £6.90        
 Weight: 1g
+***
