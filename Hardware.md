@@ -28,7 +28,9 @@ Weight: 1g
 
 **Interactive Display**
 
-We chose the [5 inch HDMI TFT LCD Touch Screen Shield (800 x 480)](http://eud.dx.com/product/5-inch-hdmi-tft-lcd-touch-screen-shield-800-x-480-for-raspberry-pi-2-model-b-b-a-b-844384212#.VWxwxlxVhHz) for Alex and Sams interactive display, compatible with [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/). The key features of the display include;
+We chose the [5 inch HDMI TFT LCD Touch Screen Shield (800 x 480)](http://eud.dx.com/product/5-inch-hdmi-tft-lcd-touch-screen-shield-800-x-480-for-raspberry-pi-2-model-b-b-a-b-844384212#.VWxwxlxVhHz) for Alex and Sams interactive display, compatible with [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/). 
+![](http://img.dxcdn.com/productimages/sku_384212_2.jpg)
+The key features of the display include;
 * 800 x 480 resolution;
 * Resistive screen;
 * Backlight control switch
@@ -53,3 +55,6 @@ Key features of the camera include:
 * All IO ports are 5V/3.3V tolerant 
 * Support JPEG compression mode, single and multiple shoot mode, one time capture multiple read operation, burst read operation, low power mode and etc. 
 * Well mated with standard Arduino boards Provide open source code library for Arduino, STM32, Chipkit, Raspberry Pi, BeagleBone Black 
+
+Cost: £23.91
+Weight: 20g
