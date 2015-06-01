@@ -39,7 +39,6 @@ Key features of the display include:
 * Suitable for Raspberry Pi series; and also support Banana Pi, pcDuino or Cubieboard etc.( but the touch function is unavailable)
 
 Cost: £33.84
-
 Weight: 118g
 ***
 
@@ -58,5 +57,5 @@ Key features of the camera include:
 * Support JPEG compression mode, single and multiple shoot mode, one time capture multiple read operation, burst read operation, low power mode and etc. 
 * Well mated with standard Arduino boards Provide open source code library for Arduino, STM32, Chipkit, Raspberry Pi, BeagleBone Black 
 
-Cost: £23.91
-Weight: 20g
+Cost: £23.91 (camera) + £2.40 (camera trigger)
+Weight: 20g (camera) + 1g  (camera trigger)
