@@ -47,7 +47,7 @@ Cost: £33.84
 Weight: 118g
 ***
 
-**Camera & Camera Trigger (including resistors)**
+**Camera and Camera Trigger (including resistors)**
 
 To facilitate the capturing of tasks, Alex and Sam are fitted with an [ArduCAM-M-2MP camera](http://www.uctronics.com/arducam-mini-module-camera-shield-w-2-mp-ov2640-for-arduino-uno-mega2560-board.html). The camera is an optimised version of ArduCAM shield Rev.C, and is a high definition 2MP SPI camera, reducing the complexity of the camera control interface.
 
@@ -71,4 +71,12 @@ Cost: £23.91 (camera) + £2.40 (camera trigger) + £0.25 (resistor)
 Weight: 20g (camera) + 1g  (camera trigger)  + 1g (resistor)
 ***
 
-**RFID + RFID Antenna**
+**RFID and RFID Antenna**
+
+***
+
+**Internet**
+
+***
+
+**Cables**
