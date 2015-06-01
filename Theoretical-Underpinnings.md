@@ -17,11 +17,12 @@ To take this even further, the democratization of education is incredibly import
 _LABORSCHULE BIELEFELD_
 The Laborschule Bielefeld is an example of a school that focuses on this democratization of education. Currently, It is the aim of this project to develop meaningful, self-directed and constructive strategies and means for homework in an open learning environment. 
 
-_FREINET PEDAGOGICS – CELESTINE FREINET_
+_FREINET PEDAGOGIES – CELESTINE FREINET_
 Freinet pedagogics, much like Peschel’s ideas of open learning, are based on the idea that children want to, and like to learn. One main aspect of the pedagogy is the development of student-curated textbooks, texts, journals, etc. Other important aspects of Freinet’s pedagogy are the importance of sharing of learning between different groups, as well as eliminating the idea of confining learning to schools. 
 
 **Role of Technology within this framework**
 While these projects and pedagogies are pedagogically very interesting, we argue that they do not necessarily take all options into consideration. We argue that for open learning, democratization of and development of technology is underutilized. Technology can help develop the ideas discussed above, moving them to a more widely connected student-centred world of education if we move away from the edutainment currently used in schools towards a use of technology that fosters creativity in student-focused and –curated challenges.
 
 _COOPERATIVE AND COMPUTER-ASSISTED OPEN LEARNING_
+
 COOL is one response to this. It “offers freedom of choice concerning topics, contents, learning methods as well as location and time” (Sabitzer, Pasterk, & Elsenbaumer, 2013) just like the opening of learning intends. It is not only based on open learning however, but rather incorporates three important aspects of learning: COoperative Open Learning, COmputer-assisted Open Learning and “cool” in the sense of interesting, motivating and fun.
