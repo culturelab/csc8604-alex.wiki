@@ -57,5 +57,10 @@ Key features of the camera include:
 * Support JPEG compression mode, single and multiple shoot mode, one time capture multiple read operation, burst read operation, low power mode and etc. 
 * Well mated with standard Arduino boards Provide open source code library for Arduino, STM32, Chipkit, Raspberry Pi, BeagleBone Black 
 
+The [Capacitive Touch Switch](http://proto-pic.co.uk/capacitive-touch-switch-2-channel/) is used as the camera trigger for Alex and Sam. The device contains 2 capacitive sensor input pins and supports enhanced functionality including proximity-sensing and power-on touch detection.
+
+![](http://cdn2.bigcommerce.com/server500/810ec/products/5765/images/26814/8dipPackageGeneric__50930.1427967034.168.168.jpg?c=2)
+
+
 Cost: £23.91 (camera) + £2.40 (camera trigger)
 Weight: 20g (camera) + 1g  (camera trigger)
