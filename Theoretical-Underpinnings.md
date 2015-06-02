@@ -8,7 +8,7 @@ For decades, pedagogues have been developing new forms of reform pedagogics to e
 
 * _STEP 0: A PRELIMINARY STEP TOWARDS OPEN LEARNING_: This is only a preliminary step towards opening the learning happening in a classroom, and is considered to be Geöffneter Unterricht rather than Offener Unterricht. This implies a teacher opens the use of relatively unimportant components of the lesson (such as time, place, or social form of learning). The content, methods, and learning processes however are determined entirely by the teacher. 
 
-* _STEP 1: METHODOLOGICAL OPENING OF LEARNING_: This is considered to be the baseline for opening learning and is based on the constructivist and learning-psychological assumption that learning is a self-active process. In this st888m8miage, the pathway to learning is freed up, while the teacher still determines the circumstances, content, and problems making them available to students.  
+* _STEP 1: METHODOLOGICAL OPENING OF LEARNING_: This is considered to be the baseline for opening learning and is based on the constructivist and learning-psychological assumption that learning is a self-active process. In this stage, the pathway to learning is freed up, while the teacher still determines the circumstances, content, and problems making them available to students.  
 
 * _STEP 2: METHODOLOGICAL AND CONTENT OPENING_: This is an extension of step 1 towards the dimension of content opening, based on the idea that learning should be based on personal interests. For a teacher, this means that there are no pre-constructed materials or preconceived learning processes. Instead, students produce and bring in topics of personal interest. 
 
