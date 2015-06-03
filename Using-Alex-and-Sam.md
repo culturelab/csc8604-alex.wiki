@@ -1,9 +1,14 @@
 **Using Alex and Sam**
 
-Alex and Sam have been designed to create and complete tasks using the interactive display and integrated camera. Once an image has been captured, moderation is required using RFID tagging before being uploaded to the website. The specific steps are described below.
+Alex and Sam have been designed for students, teachers, carers and/ or parents to create and complete tasks for facilitate knowledge exchange between the classroom and rurrounding communities, in the home, for example. The bears are digitally enabled with an interactive touch display, camera and RFID tagging components (used to moderate input before uploading to a public website). The specific steps are described in more detail below.
 
 **Choosing or creating a task**
-![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Screenshots/Tasks.png)
+
+The user is able to create a task by selecting the tab 'create a task' (see image below)
+![Task image, create or choose existing task to complete. ](![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Screenshots/Tasks.png))
+
+
+
 ![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Screenshots/CreateTask.png)
 **Carrying out the task**
 
