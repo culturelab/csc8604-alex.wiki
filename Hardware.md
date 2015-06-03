@@ -83,6 +83,8 @@ Weight: 20g (camera) + 1g  (camera trigger)  + 1g (resistor)
 ***
 
 **Cables**
+
+
 ![](http://ecx.images-amazon.com/images/I/41dMpWUwzgL._SX385_.jpg)
 
 ![](http://ecx.images-amazon.com/images/I/61YQaxhqVxL._SL1100_.jpg)
