@@ -1,4 +1,4 @@
-After the child, teacher, or parent finished the interaction with the bear, and a post has been moderated the image and text get uploaded to a server and put on the website **[insert link]** automatically.
+After the child, teacher, or parent finished the interaction with the bear, and a post has been moderated the image and text get uploaded to a server and put on the website **[insert link]** automatically. The website is written in a tone that is easy to understand by students, teachers, and parents or guardians. 
 
 The website has three main functions:
 
@@ -11,17 +11,17 @@ The website has three main functions:
 
 **[insert screenshot]**
 
-Description of all the elements
+On the homepage, an image of the two stuffed animals works as a link to the ‘Bear Autopsy’ page where all the components are described. Under this image an introduction to the bears and project is given. Below which the tasks appear in the same style as they do on the display in the bears. These appear automatically when a task (with a moderated contribution) is added to one of the bears. 
 
 ***
 **Tasks and Contributions**
 
 **[insert screenshot]**
 
-Description of all the elements
+Pressing on one of these tasks takes the user to the Contributions page. Here, the task title, image, and question are displayed; as well as all contributions that have been moderated are aggregated one under the other. 
 ***
 **Bear Autopsy** 
 
 **[insert screenshot]**
 
-Description of all the elements
+Pressing on the image of the stuffed animals on the homepage will bring the user to this site. Here the hardware is shown in an image, as well as described. At the bottom of the page, there is also a description of how the hardware is connected within the bear. 
