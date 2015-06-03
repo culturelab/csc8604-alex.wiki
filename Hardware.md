@@ -72,11 +72,17 @@ Weight: 20g (camera) + 1g  (camera trigger)  + 1g (resistor)
 ***
 
 **RFID and RFID Antenna**
+![](https://cdn.sparkfun.com//assets/parts/4/3/8/9/10126-01.jpg)
 
+![](https://cdn.sparkfun.com//assets/parts/4/8/7/6/10406-01.jpg)
 ***
 
 **Internet**
+![](http://ecx.images-amazon.com/images/I/51mmRUEVIHL._SL1000_.jpg)
 
 ***
 
 **Cables**
+![](http://ecx.images-amazon.com/images/I/41dMpWUwzgL._SX385_.jpg)
+
+![](http://ecx.images-amazon.com/images/I/61YQaxhqVxL._SL1100_.jpg)
