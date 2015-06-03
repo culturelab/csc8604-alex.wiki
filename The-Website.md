@@ -11,17 +11,17 @@ The website has three main functions:
 
 **[insert screenshot]**
 
-On the homepage, an image of the two stuffed animals works as a link to the ‘Bear Autopsy’ page where all the components are described. Under this image an introduction to the bears and project is given. Below which the tasks appear in the same style as they do on the display in the bears. These appear automatically when a task (with a moderated contribution) is added to one of the bears. 
+On the homepage, an image of the two stuffed animals works as a link to the ‘Bear Autopsy’ page where all the components are described. An introduction to the bears and project context are provided here for the user. Following the introduction, the tasks appear in the same style as they do on the interactive display on the bears. These appear automatically when a task (with a moderated contribution) is added to one of the bears. 
 
 ***
 **Tasks and Contributions**
 
 **[insert screenshot]**
 
-Selecting one of these tasks takes the user to the Contributions page. Here, the task title, image, and question are displayed; as well as all contributions that have been moderated are aggregated one under the other. 
+Selecting one of these tasks takes the user to the 'contributions' page. Here, the task title, image, and question are displayed; as well as all contributions that have been moderated are aggregated one under the other. 
 ***
 **Bear Autopsy** 
 
 **[insert screenshot]**
 
-Selecting the image of the stuffed animals on the homepage will direct the user to this page. The hardware is described with key features and additional images. There is also information on how the hardware is connected within the bears.  
+Selecting the image of the bears on the homepage will direct the user to this page. The hardware is described with key features and additional images. There is also information on how the hardware is connected within the bears, located to the bottom of the page.  
