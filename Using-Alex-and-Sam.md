@@ -1,7 +1,7 @@
 **Using Alex and Sam**
 
 Alex and Sam have been designed for students, teachers, parents and/or guardians to create and complete tasks for facilitating knowledge exchange between the classroom and surrounding communities, for example, the home. 
-The bears are digitally enabled with an interactive touch display, camera and RFID tagging components (used to moderate input before uploading to a public website). The bears are linked up to a publicly available website, where all tasks and contributions are visible once complete. Task creation and completion are described in more detail below. Information on the website is available under *'website'*.
+The bears are digitally enabled with an interactive touch display, camera and RFID tagging components (used to moderate input before uploading to a public website). The bears are linked up to a publicly available website, where all tasks and contributions are visible once complete. Task creation and completion are described in more detail below. Information on the website is available under *'the website'*.
 
 **Choosing or creating a task**
 
