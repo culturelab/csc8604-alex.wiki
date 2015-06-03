@@ -1,5 +1,7 @@
 **Welcome to the wiki on Adventurous Alex and Serendipitous Sam!**
 
+As part of an assignment for [Digital Civics](http://digitalcivics.org.uk) Jan, Emma, and Angelika have developed two stuffed animals that connect a classroom to the world around them. 
+***
 Since “Open Educational Practices often involve introducing students to online peer production communities that are independent of formal education environments, “ (Forsyth & Cummings, 2011) we have developed technology that incorporates the ideas of the German Pedagogue Falko Peschel and democratic education (for more information, see 'Theoretical Underpinnings'). We believe that by using these devices, it is possible to open the classroom up to Peschel’s step 3 while simultaneously democratizing education by allowing students to create, curate, and develop their own interests through creating choice themselves. 
 ***
 This project is made up of two teddy bears that we have named Alex and Sam, who are connected to a website. The teddies' names were chosen carefully to be gender neutral, so all students are able to identify with them, and as not to disenfranchise children of any genders from this technology. The teddies are two cute and cuddly stuffed toys that can be played with just like any other. The only difference is that on top of being adorable balls of fluff, these animals are also filled with technology. 
