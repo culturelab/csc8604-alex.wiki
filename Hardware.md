@@ -115,3 +115,5 @@ Weight: 60g
 **Cables**
 
 Four cables were used to connect the hardware; 2 [Generic Micro USB Data Cable Charger Lead](http://www.amazon.co.uk/Generic-Charger-Galaxy-Samsung-Blackberry/dp/B00D177YM6/) and 2 [Hama USB 2.0 Cable USB mini USB-B Plug (B 5Pin), 1.8 m](http://www.amazon.co.uk/Hama-USB-Cable-USB--Plug/dp/B0009V8WZA/)
+
+Cost: £1.80
