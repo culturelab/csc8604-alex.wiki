@@ -1,4 +1,4 @@
-Short intro to Hardware
+This page describes the hardware inside Alex and key features. 
 
 ***
 
