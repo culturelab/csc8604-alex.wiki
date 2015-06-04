@@ -107,11 +107,11 @@ Key features of the 3G WiFi Mobile Router include:
 * Connect 3G Card, works as 3G Wifi Routerbr> Automatic recognize for ADSL, CATV broadband and switch for the port of WAN/LAN
 * System Compatibility: Windows 2000/XP/Vista/Win 7, MAC OS, Linux
 
-Cost:     
-Weight:     
-
+Cost: £7.99     
+Weight: 60g     
 
 ***
 
 **Cables**
 
+Four cables were used to connect the hardware; 2 [Generic Micro USB Data Cable Charger Lead](http://www.amazon.co.uk/Generic-Charger-Galaxy-Samsung-Blackberry/dp/B00D177YM6/) and 2 [Hama USB 2.0 Cable USB mini USB-B Plug (B 5Pin), 1.8 m](http://www.amazon.co.uk/Hama-USB-Cable-USB--Plug/dp/B0009V8WZA/)
