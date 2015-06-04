@@ -72,9 +72,23 @@ Weight: 20g (camera) + 1g  (camera trigger)  + 1g (resistor)
 ***
 
 **RFID and RFID Antenna**
+
+The [RFID](http://electronics.howstuffworks.com/gadgets/high-tech-gadgets/rfid.htm) (Radio Frequency Identification) is used to control the moderation of task submissions before being uploaded to the website. The moderation is carried out by teachers or parent/guardian. 
+
 ![](https://cdn.sparkfun.com//assets/parts/4/3/8/9/10126-01.jpg)
 
+Key features of the RFID include:
+* UART interface up to 115200bps
+* I2C interface up to 400 KHz
+* Complete read/write module excluding antenna
+* 5V supply
+* 2 general purpose outputs
+* 2 general purpose inputs
+
+The RFID needs to be connected to an antenna (see below image) to work. 
+
 ![](https://cdn.sparkfun.com//assets/parts/4/8/7/6/10406-01.jpg)
+
 ***
 
 **Internet**
