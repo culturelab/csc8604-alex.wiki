@@ -95,7 +95,21 @@ Weight: 9g (RFID) + 23g (antenna)
 ***
 
 **Internet**
-![](http://ecx.images-amazon.com/images/I/51mmRUEVIHL._SL1000_.jpg)
+
+The internet is supplied to the bear using a mini [3G WiFi Mobile Router](http://www.amazon.co.uk/eSynic-150Mbps-Wireless-Hotspot-1800mAh/dp/B00ISPHN4U/)
+
+![](http://ecx.images-amazon.com/images/I/51Jm%2B5jegfL._SL1000_.jpg)
+
+Key features of the 3G WiFi Mobile Router include:
+* 1800mAh of li-polymer battery, continuous working of 4 hours, with the status Power Indicator 
+* Work as Wifi Hotspot, sharing the flow of iphone for multi-devices
+* Support shut down/boot-strap to charge these series of products, like ipad, iphone, itouch, etc
+* Connect 3G Card, works as 3G Wifi Routerbr> Automatic recognize for ADSL, CATV broadband and switch for the port of WAN/LAN
+* System Compatibility: Windows 2000/XP/Vista/Win 7, MAC OS, Linux
+
+Cost:     
+Weight:     
+
 
 ***
 
