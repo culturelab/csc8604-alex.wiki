@@ -1,5 +1,7 @@
 **Welcome to the wiki on Adventurous Alex !**
 
+![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Photos/IMG_9122.JPG)
+
 As part of an assignment for [Digital Civics](http://digitalcivics.org.uk) Jan, Emma, and Angelika have developed an interactive teddy, Adventurous Alex that connects a classroom to the world around them. 
 ***
 Since “Open Educational Practices often involve introducing students to online peer production communities that are independent of formal education environments, “ (Forsyth & Cummings, 2011) we have developed technology that incorporates the ideas of the German Pedagogue Falko Peschel and democratic education (for more information, see 'Theoretical Underpinnings'). We believe that by using these devices, it is possible to open the classroom up to Peschel’s step 3 while simultaneously democratizing education by allowing students to create, curate, and develop their own interests through creating choice themselves. 
