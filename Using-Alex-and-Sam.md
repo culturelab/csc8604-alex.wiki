@@ -1,11 +1,11 @@
-**Using Alex and Sam**
+**Using Alex**
 
-Alex and Sam have been designed for students, teachers, parents and/or guardians to create and complete tasks for facilitating knowledge exchange between the classroom and surrounding communities, for example, within the home. 
-The bears are digitally enabled with an interactive touch display, camera and RFID tagging components (used to moderate input before uploading to a public website). The bears are linked up to a publicly available website, where all tasks and contributions are visible once complete. Task creation and completion are described in more detail below. Information on the website is available under *'the website'*.
+Alex has been designed for students, teachers, parents and/or guardians to create and complete tasks for facilitating knowledge exchange between the classroom and surrounding communities, for example, within the home. 
+Alex is digitally enabled with an interactive touch display, camera and RFID tagging components (used to moderate input before uploading to a public website). The bear is linked up to a publicly available website, where all tasks and contributions are visible once complete. Task creation and completion are described in more detail below. Information on the website is available under *'the website'*.
 
 **Choosing or creating a task**
 
-The user is able to create a task by selecting the tab 'create a task' (see image below) on the interactive display, situated on the bears torso. If there is already a task available, the user is able to select the task and contribute accordingly.  
+The user is able to create a task by selecting the tab 'create a task' (see image below) on the interactive touch display, situated on the torso of the bear. If there is already a task available, the user is able to select the task and contribute accordingly.  
 
 ![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Screenshots/Tasks.png)
 
@@ -15,7 +15,7 @@ Creating a new task (see image below). The user is required to input a title, wi
 
 **Carrying out the task**
 
-The user contributes to a task by taking a photo with the camera that is situated in the nose of the bears, see below. They can delete and retake images as many times as they wish until they are happy. 
+The user contributes to a task by taking a photo with the camera that is situated in the nose of the bear, see below. They can delete and retake images as many times as they wish until they are happy. 
 
 *Taking a photo*
 
@@ -33,7 +33,7 @@ Once the task is complete, the entries are stored in the moderation list until c
 
 ![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Screenshots/TasksWithModeration.png)
 
-On the task page, an icon showing that there are waiting entries to be moderated is displayed. The guardian or teacher checks the entry and is able to release the image for uploading to the website using RFID tagging, located in the arm of the bears. They are able to select the post and either 'deny and delete' or 'allow and upload', see images below. 
+On the task page, an icon showing that there are waiting entries to be moderated is displayed. The guardian or teacher checks the entry and is able to release the image for uploading to the website using RFID tagging, located in the arm of the bear. They are able to select the post and either 'deny and delete' or 'allow and upload', see images below. 
 
 ![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Screenshots/ModerationList.png)
 
