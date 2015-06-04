@@ -43,7 +43,7 @@ Key features of the display include:
 * Working voltage DC 5V / 2A
 * Suitable for Raspberry Pi series and also supported by Banana Pi, pcDuino or Cubieboard etc.( but the touch function is unavailable)
 
-Cost: £33.84
+Cost: £33.84     
 Weight: 118g
 ***
 
@@ -67,7 +67,7 @@ The [Capacitive Touch Switch](http://proto-pic.co.uk/capacitive-touch-switch-2-c
 ![](http://cdn2.bigcommerce.com/server500/810ec/products/5765/images/26814/8dipPackageGeneric__50930.1427967034.168.168.jpg?c=2)
 
 
-Cost: £23.91 (camera) + £2.40 (camera trigger) + £0.25 (resistor)
+Cost: £23.91 (camera) + £2.40 (camera trigger) + £0.25 (resistor)     
 Weight: 20g (camera) + 1g  (camera trigger)  + 1g (resistor)
 ***
 
@@ -89,6 +89,9 @@ The RFID needs to be connected to an antenna (see below image) to work.
 
 ![](https://cdn.sparkfun.com//assets/parts/4/8/7/6/10406-01.jpg)
 
+Cost: £25.91 (RFID) + £15.46 (antenna)      
+Weight: 9g (RFID) + 23g (antenna)
+
 ***
 
 **Internet**
@@ -98,7 +101,3 @@ The RFID needs to be connected to an antenna (see below image) to work.
 
 **Cables**
 
-
-![](http://ecx.images-amazon.com/images/I/41dMpWUwzgL._SX385_.jpg)
-
-![](http://ecx.images-amazon.com/images/I/61YQaxhqVxL._SL1100_.jpg)
