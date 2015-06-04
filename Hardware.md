@@ -4,7 +4,7 @@ Short intro to Hardware
 
 **The Battery and Wireless Charging Module**
 
-In order to keep Alex and Sam healthy and charged, we need a battery. The one that we chose is the [Petiisntoy 50000mAh External Power Bank Backup Dual USB Charger for iPhone iPad HTC PSP](http://www.amazon.co.uk/Petiisntoy-50000mAh-External-Backup-Charger/dp/B00NOPXZTG/). Along with the [Wireless Charging Module](https://www.coolcomponents.co.uk/wireless-charging-module-5v-1a.html) we were able to ensure that the toys would be ready to go at all times by allowing them to charge without being plugged in. It is made up of a transmitter and insulation coil with an output of up to 5v and 1A when there is a 5v input. 
+In order to keep Alex healthy and charged, we need a battery. The one that we chose is the [Petiisntoy 50000mAh External Power Bank Backup Dual USB Charger for iPhone iPad HTC PSP](http://www.amazon.co.uk/Petiisntoy-50000mAh-External-Backup-Charger/dp/B00NOPXZTG/). Along with the [Wireless Charging Module](https://www.coolcomponents.co.uk/wireless-charging-module-5v-1a.html) we were able to ensure that the toys would be ready to go at all times by allowing them to charge without being plugged in. It is made up of a transmitter and insulation coil with an output of up to 5v and 1A when there is a 5v input. 
 
 ![](http://ecx.images-amazon.com/images/I/31QwBlG23HL._SX300_.jpg)
 
@@ -14,7 +14,7 @@ Weight: 249g
 
 **The Raspberry Pi**
 
-We chose the [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/) as the core of Alex and Sam. This tiny computer board is an upgrade of the previous Pi B+ board. It runs on an ARM Cortex-A7 processor, which allows it to run all ARM GNU/Linux distributions (eg. Snappy Ubuntu Core and Microsoft Windows 10). This means, that it runs at 900 MHz with the BCM2836 SoC (which means that it has more Internet of Things capability and connectivity than its forerunner). Also, it has six times the processing power of its predecessor which means it's quicker to start-up. 
+We chose the [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/) as the core of Alex. This tiny computer board is an upgrade of the previous Pi B+ board. It runs on an ARM Cortex-A7 processor, which allows it to run all ARM GNU/Linux distributions (eg. Snappy Ubuntu Core and Microsoft Windows 10). This means, that it runs at 900 MHz with the BCM2836 SoC (which means that it has more Internet of Things capability and connectivity than its forerunner). Also, it has six times the processing power of its predecessor which means it's quicker to start-up. 
 ![](http://cdn.shopify.com/s/files/1/0176/3274/products/100437_2_e7a28df2-0ef5-4423-94f3-7f04ebd9e6c1_1024x1024.jpg?v=1422867596)
 
 Cost: £26.60          
@@ -23,7 +23,7 @@ Weight: 59g
 
 **The Memory Card**
 
-The [Verbatim Micro SDHC Card 16GB Class 10](http://uk.rs-online.com/web/p/secure-digital-cards/7504792/) is a MicroSDHC Card with a Speed Class Rating of 10. It has a capacity of 16GB which should be more than enough to store the text and picture input data, as well as all the software that is needed for Alex and Sam to keep the learning going. 
+The [Verbatim Micro SDHC Card 16GB Class 10](http://uk.rs-online.com/web/p/secure-digital-cards/7504792/) is a MicroSDHC Card with a Speed Class Rating of 10. It has a capacity of 16GB which should be more than enough to store the text and picture input data, as well as all the software that is needed for Alex to keep the learning going. 
 
 ![](http://ecx.images-amazon.com/images/I/41BU-F%2BzVkL._SX300_.jpg)
 
@@ -33,7 +33,7 @@ Weight: 1g
 
 **Interactive Display**
 
-We chose the [5 inch HDMI TFT LCD Touch Screen Shield (800 x 480)](http://eud.dx.com/product/5-inch-hdmi-tft-lcd-touch-screen-shield-800-x-480-for-raspberry-pi-2-model-b-b-a-b-844384212#.VWxwxlxVhHz) for Alex and Sams interactive display, compatible with [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/). 
+We chose the [5 inch HDMI TFT LCD Touch Screen Shield (800 x 480)](http://eud.dx.com/product/5-inch-hdmi-tft-lcd-touch-screen-shield-800-x-480-for-raspberry-pi-2-model-b-b-a-b-844384212#.VWxwxlxVhHz) for Alexs interactive display, compatible with [Raspberry Pi 2 Model B](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8326274/). 
 ![](http://img.dxcdn.com/productimages/sku_384212_2.jpg)
 
 Key features of the display include:
@@ -49,7 +49,7 @@ Weight: 118g
 
 **Camera and Camera Trigger (including resistors)**
 
-To facilitate the capturing of tasks, Alex and Sam are fitted with an [ArduCAM-M-2MP camera](http://www.uctronics.com/arducam-mini-module-camera-shield-w-2-mp-ov2640-for-arduino-uno-mega2560-board.html). The camera is an optimised version of ArduCAM shield Rev.C, and is a high definition 2MP SPI camera, reducing the complexity of the camera control interface.
+To facilitate the capturing of tasks, Alex is fitted with an [ArduCAM-M-2MP camera](http://www.uctronics.com/arducam-mini-module-camera-shield-w-2-mp-ov2640-for-arduino-uno-mega2560-board.html). The camera is an optimised version of ArduCAM shield Rev.C, and is a high definition 2MP SPI camera, reducing the complexity of the camera control interface.
 
 ![](http://www.uctronics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/a/r/arduino_mini_2mp_1.jpg)
 Key features of the camera include:
