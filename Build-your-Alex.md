@@ -13,6 +13,7 @@ Align the Raspberry Pi and display so that the HDMI connectors are aligned and j
 ### Connecting the camera
 The camera comes with a jumper wire cable of random colours.
 <img src="https://openlab.ncl.ac.uk/publicweb/alex/assets/Guide/Camera1.JPG" width="600px" />
+
 Connect it to the display connector as specified in the following table:
 
 | Display | Camera |
@@ -26,9 +27,26 @@ Connect it to the display connector as specified in the following table:
 | SDA     | SDA    |
 | SCL     | SCL    |
 **Important notes:**
-1. Note that the camera must be powered from the 3.3V power, as it communicates with the Raspberry pi and could otherwise potentially damage the board.
+
+1. Note that the camera must be powered from the 3.3V power, as it communicates with the Raspberry Pi and could otherwise potentially damage the board inputs.
 2. MI is MOSI and MO is MISO. Either this is an error in labelling or they are the first and last letters.
 
+### Connecting the RFID
+The RFID module is separate from the RFID antenna and they need to be soldered together.
+<img src="https://openlab.ncl.ac.uk/publicweb/alex/assets/Guide/Rfid1.JPG" width="600px" />
+
+Connect it to the display connector as specified in the following table:
+
+| Raspberry Pi | Display | RFID | Antenna |
+| ------------ | ------- | ------ | --- |
+| GPIO27 | P2     | RST     | D13 |
+| GPIO22 | P3     | TAGF    | D11 |
+| 5V | 5V | VCC | 5V |
+| Ground | GND | GND | GND |
+
+**Important notes:**
+1. The RFID seek for tag command does not work unless powered by 5V power supply, so use 5V for this module.
+2. Due to the TTL logic, the TAGF to P3 must be connected through a 1K resistor.
 
 # Deploying the device code
 1. Deploying the code requires Windows 10 build 10069 or newer and Visual Studio 2015 CTP 5 or newer. Copy of the Windows can be obtained for free at http://preview.windows.com/, copy of Visual studio at https://www.visualstudio.com/.
