@@ -1,6 +1,6 @@
-**Welcome to the wiki on Adventurous Alex !**
+**Welcome to the wiki on Adventurous Alex!**
 
-![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Photos/IMG_9122.JPG)
+![](http://openlab.ncl.ac.uk/publicweb/alex/assets/Photos/IMG_9122s.jpg)
 
 As part of an assignment for [Digital Civics](http://digitalcivics.org.uk) Jan, Emma, and Angelika have developed an interactive teddy, Adventurous Alex that connects a classroom to the world around them. 
 ***
