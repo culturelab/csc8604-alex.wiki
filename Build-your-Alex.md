@@ -26,9 +26,11 @@ Connect it to the display connector as specified in the following table:
 | **3.3V** | **5V** |
 | SDA     | SDA    |
 | SCL     | SCL    |
+
 **Important notes:**
 
 1. Note that the camera must be powered from the 3.3V power, as it communicates with the Raspberry Pi and could otherwise potentially damage the board inputs.
+
 2. MI is MOSI and MO is MISO. Either this is an error in labelling or they are the first and last letters.
 
 ### Connecting the RFID
@@ -45,8 +47,10 @@ Connect it to the display connector as specified in the following table:
 | Ground | GND | GND | GND |
 
 **Important notes:**
+
 1. The RFID seek for tag command does not work unless powered by 5V power supply, so use 5V for this module.
-2. Due to the TTL logic, the TAGF to P3 must be connected through a 1K resistor.
+
+2. Due to the TTL logic, the TAGF to P3 must be connected through a 1K resistor to interface the Raspberry Pi.
 
 # Deploying the device code
 1. Deploying the code requires Windows 10 build 10069 or newer and Visual Studio 2015 CTP 5 or newer. Copy of the Windows can be obtained for free at http://preview.windows.com/, copy of Visual studio at https://www.visualstudio.com/.
