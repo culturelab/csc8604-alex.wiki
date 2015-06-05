@@ -1,3 +1,35 @@
+# Wiring up the bowels
+See the [Hardware](https://github.com/culturelab/csc8604-alex/wiki/Hardware) page for the list of hardware that is needed to build the teddy. The general connection overview is as follows:
+<img src="https://openlab.ncl.ac.uk/publicweb/alex/assets/Connection.png" width="600px" />
+
+### Connecting the display
+The display comes with an HDMI bridge between Raspberry Pi and an on-board connector.
+<img src="https://openlab.ncl.ac.uk/publicweb/alex/assets/Guide/Display1.JPG" width="600px" />
+
+Align the Raspberry Pi and display so that the HDMI connectors are aligned and join them with the HDMI bridge.
+
+<img src="https://openlab.ncl.ac.uk/publicweb/alex/assets/Guide/Display2.JPG" width="300px" /><img src="https://openlab.ncl.ac.uk/publicweb/alex/assets/Guide/Display3.JPG" width="300px" />
+
+### Connecting the camera
+The camera comes with a jumper wire cable of random colours.
+<img src="https://openlab.ncl.ac.uk/publicweb/alex/assets/Guide/Camera1.JPG" width="600px" />
+Connect it to the display connector as specified in the following table:
+
+| Display | Camera |
+| ------- | ------ |
+| CE0     | CS     |
+| MI      | MOSI   |
+| MO      | MISO   |
+| SCK     | SCK    |
+| GND     | GND    |
+| **3.3V** | **5V** |
+| SDA     | SDA    |
+| SCL     | SCL    |
+**Important notes:**
+1. Note that the camera must be powered from the 3.3V power, as it communicates with the Raspberry pi and could otherwise potentially damage the board.
+2. MI is MOSI and MO is MISO. Either this is an error in labelling or they are the first and last letters.
+
+
 # Deploying the device code
 1. Deploying the code requires Windows 10 build 10069 or newer and Visual Studio 2015 CTP 5 or newer. Copy of the Windows can be obtained for free at http://preview.windows.com/, copy of Visual studio at https://www.visualstudio.com/.
 2. Follow the [Getting Started](http://ms-iot.github.io/content/en-US/win10/SetupRPI.htm) guide to install Windows IoT core on the Raspberry Pi.
